@@ -146,3 +146,10 @@ about right" check is open to the same mistake in the other direction.
 Code: GPL-3.0-or-later ([`LICENSE`](LICENSE)). The data is not redistributed; see `DATA.md`.
 
 Built with AI assistance; reviewed, run and maintained by Amit Shenoy.
+
+## Sibling project
+
+[`solubility-split-check`](https://github.com/xX-its-amit-Xx/solubility-split-check) asks the prior
+question on the same table: how much of a model's *accuracy* survives a scaffold split (a random forest's
+error rises 27%). This repository asks what happens to its *stated uncertainty*. Accuracy degrades
+gracefully; the coverage promise does not — it is either kept or it is not.
